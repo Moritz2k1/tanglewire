@@ -1,0 +1,11 @@
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/obj/Debug/net10.0/TangleWire.Runtime.GeneratedMSBuildEditorConfig.editorconfig
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/obj/Debug/net10.0/TangleWire.Runtime.AssemblyInfoInputs.cache
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/obj/Debug/net10.0/TangleWire.Runtime.AssemblyInfo.cs
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/obj/Debug/net10.0/TangleWire.Runtime.csproj.CoreCompileInputs.cache
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/bin/Debug/net10.0/TangleWire.Runtime.deps.json
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/bin/Debug/net10.0/TangleWire.Runtime.dll
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/bin/Debug/net10.0/TangleWire.Runtime.pdb
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/obj/Debug/net10.0/TangleWire.Runtime.dll
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/obj/Debug/net10.0/refint/TangleWire.Runtime.dll
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/obj/Debug/net10.0/TangleWire.Runtime.pdb
+/Users/momo/git/tanglewire/src/TangleWire.Runtime/obj/Debug/net10.0/ref/TangleWire.Runtime.dll

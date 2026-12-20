@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/Sample.Backend/Sample.Backend.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/TangleWire.Attributes/TangleWire.Attributes.csproj" />
+    <Project Path="src/TangleWire.Bridge/TangleWire.Bridge.csproj" />
+    <Project Path="src/TangleWire.Cli/TangleWire.Cli.csproj" />
+    <Project Path="src/TangleWire.Generator/TangleWire.Generator.csproj" />
+    <Project Path="src/TangleWire.Runtime/TangleWire.Runtime.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TangleWire.Bridge.Tests/TangleWire.Bridge.Tests.csproj" />
+    <Project Path="tests/TangleWire.Cli.Tests/TangleWire.Cli.Tests.csproj" />
+    <Project Path="tests/TangleWire.Generator.Tests/TangleWire.Generator.Tests.csproj" />
+    <Project Path="tests/TangleWire.Runtime.Tests/TangleWire.Runtime.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <!-- This repo uses SHA-256 git hashes; SourceLink only accepts SHA-1 and fails the build.
+         Re-enable once SourceLink supports SHA-256 (needed for debuggable NuGet packages). -->
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+</Project>

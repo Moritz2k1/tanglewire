@@ -1,0 +1,15 @@
+/Users/momo/git/tanglewire/src/TangleWire.Cli/bin/Debug/net10.0/TangleWire.Cli.deps.json
+/Users/momo/git/tanglewire/src/TangleWire.Cli/bin/Debug/net10.0/TangleWire.Cli.dll
+/Users/momo/git/tanglewire/src/TangleWire.Cli/bin/Debug/net10.0/TangleWire.Cli.pdb
+/Users/momo/git/tanglewire/src/TangleWire.Cli/bin/Debug/net10.0/TangleWire.Bridge.dll
+/Users/momo/git/tanglewire/src/TangleWire.Cli/bin/Debug/net10.0/TangleWire.Bridge.pdb
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/TangleWire.Cli.csproj.AssemblyReference.cache
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/TangleWire.Cli.GeneratedMSBuildEditorConfig.editorconfig
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/TangleWire.Cli.AssemblyInfoInputs.cache
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/TangleWire.Cli.AssemblyInfo.cs
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/TangleWire.Cli.csproj.CoreCompileInputs.cache
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/TangleWi.D8F07C58.Up2Date
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/TangleWire.Cli.dll
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/refint/TangleWire.Cli.dll
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/TangleWire.Cli.pdb
+/Users/momo/git/tanglewire/src/TangleWire.Cli/obj/Debug/net10.0/ref/TangleWire.Cli.dll

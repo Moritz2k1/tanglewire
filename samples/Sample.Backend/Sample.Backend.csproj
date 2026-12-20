@@ -1,0 +1,11 @@
+﻿<?xml version="1.0"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\TangleWire.Attributes\TangleWire.Attributes.csproj"/>
+    <ProjectReference Include="..\..\src\TangleWire.Runtime\TangleWire.Runtime.csproj"/>
+    <ProjectReference Include="..\..\src\TangleWire.Generator\TangleWire.Generator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false"/>
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+</Project>

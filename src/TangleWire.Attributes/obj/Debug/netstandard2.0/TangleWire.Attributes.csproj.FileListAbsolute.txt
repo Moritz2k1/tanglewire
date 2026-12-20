@@ -1,0 +1,10 @@
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/obj/Debug/netstandard2.0/TangleWire.Attributes.csproj.AssemblyReference.cache
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/obj/Debug/netstandard2.0/TangleWire.Attributes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/obj/Debug/netstandard2.0/TangleWire.Attributes.AssemblyInfoInputs.cache
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/obj/Debug/netstandard2.0/TangleWire.Attributes.AssemblyInfo.cs
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/obj/Debug/netstandard2.0/TangleWire.Attributes.csproj.CoreCompileInputs.cache
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/bin/Debug/netstandard2.0/TangleWire.Attributes.deps.json
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/bin/Debug/netstandard2.0/TangleWire.Attributes.dll
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/bin/Debug/netstandard2.0/TangleWire.Attributes.pdb
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/obj/Debug/netstandard2.0/TangleWire.Attributes.dll
+/Users/momo/git/tanglewire/src/TangleWire.Attributes/obj/Debug/netstandard2.0/TangleWire.Attributes.pdb
