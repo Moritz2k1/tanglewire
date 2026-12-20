@@ -1,0 +1,78 @@
+# ─────────────────────────────────────────────
+# macOS
+# ─────────────────────────────────────────────
+.DS_Store
+._*
+
+# ─────────────────────────────────────────────
+# Editors / IDEs
+# ─────────────────────────────────────────────
+.vs/
+.idea/
+*.sln.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.user
+*.suo
+*.swp
+
+# ─────────────────────────────────────────────
+# .NET
+# ─────────────────────────────────────────────
+## Build output (also catches NativeAOT publish output: bin/<cfg>/<tfm>/<rid>/publish/)
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/build/
+
+## Tests / coverage
+[Tt]est[Rr]esult*/
+*.trx
+coverage*.json
+coverage*.xml
+*.coverage
+*.coveragexml
+
+## Roslyn / tooling
+*.binlog
+*.received.*
+# Verify snapshot tests: keep *.verified.*, ignore *.received.*
+
+# ─────────────────────────────────────────────
+# Swift / Xcode
+# ─────────────────────────────────────────────
+## Swift Package Manager
+.build/
+.swiftpm/
+# Package.resolved is committed on purpose for reproducible sample builds
+
+## Xcode user state
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+
+## Build products
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+*.xcframework
+*.dylib
+*.a
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
